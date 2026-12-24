@@ -167,10 +167,10 @@ forever-agent@~0.6.1:
   version "0.6.1"
   resolved "https://registry.yarnpkg.com/forever-agent/-/forever-agent-0.6.1.tgz#fbc71f0c41adeb37f96c577ad1ed42d8fdacca91"
 
-form-data@^2.5.6, form-data@~2.3.2:
-  version "2.5.6"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-2.5.6.tgz#ef39b3d99e2fc9f25420c0db7962fe36cafcd244"
-  integrity sha512-Ogz/E85h9tlfJzpI6TuFpGcHZFhLrb9Gw8wq9v40CxSCPnv7ahKr6Xgtkn0KYCDQJ8DNn5VoMO8EXr9V5PadyA==
+form-data@2.5.7, form-data@~2.3.2:
+  version "2.5.7"
+  resolved "https://registry.yarnpkg.com/form-data/-/form-data-2.5.7.tgz#5937d262bf4e3bc345f8c589cb59c75d75b106af"
+  integrity sha512-UkGKfw81gQ8eixxw0+GtiWTEqJ3ZTHCxq/RrmzJP4YdYw40snDfFzP5jGd1SC9gjT3e2YuNBl2gUNZ0rma4fmw==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -372,10 +372,9 @@ request-promise-native@^1.0.4:
     stealthy-require "^1.1.0"
     tough-cookie ">=2.3.0"
 
-request@^2.88.0:
-  version "2.88.2"
-  resolved "https://registry.yarnpkg.com/request/-/request-2.88.2.tgz#d73c918731cb5a87da047e207234146f664d12b3"
-  integrity sha512-MsvtOrfG9ZcrOwAW+Qi+F6HbD0CWXEh9ou77uOb7FM2WPhwT7smM833PzanhJLsgXjN89Ir6V2PczXNnMpwKhw==
+"request@https://npm.aikido.io/11e177582286e410ce0e2/request@2.88.2-aikido.1":
+  version "2.88.2-aikido.1"
+  resolved "https://npm.aikido.io/11e177582286e410ce0e2/request@2.88.2-aikido.1#d0ee006d0f32d366418778d82943180132d07d4f"
   dependencies:
     aws-sign2 "~0.7.0"
     aws4 "^1.8.0"
